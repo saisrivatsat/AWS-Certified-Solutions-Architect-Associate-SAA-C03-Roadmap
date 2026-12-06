@@ -38,3 +38,7 @@ Also explore [AI services](notes/12-ai.md), [Architecture patterns](architecture
 
 This is a living study guide, not an official AWS publication. It contains original educational notes, not actual exam questions, exam recollections or answer dumps. Labs are proposed exercises until independently completed. Service features, prices and quotas change; check the linked AWS documentation before deploying. Certification completion is not asserted here.
 
+
+## Cloud Architect | Exam Studio
+
+An independent browser-based practice simulator: 65 original questions, 130- or 140-minute full mock sessions, quick and topic sets, flagging, end-of-exam review, raw practice scores and explanations. [Explore the simulator source and launch instructions](practice/README.md). No exam dumps or confidential content are included.
