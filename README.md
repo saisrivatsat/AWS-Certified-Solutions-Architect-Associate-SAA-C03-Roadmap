@@ -34,9 +34,23 @@ Also explore [AI services](notes/12-ai.md), [Architecture patterns](architecture
 4. Complete small labs and clean up resources.
 5. Practice with authorized practice materials and explain decisions without memorizing answers.
 
+## Architecture decision practice
+
+After working through a topic, write a short decision record instead of memorizing individual service names. For each scenario, capture:
+
+| Question | What to record |
+|---|---|
+| Requirement | Workload, traffic pattern, latency, data sensitivity, and recovery objectives |
+| Options | At least two feasible architectures |
+| Decision | Selected design and why it fits the requirements |
+| Trade-offs | Security, reliability, performance, cost, and operational burden |
+| Validation | How failure recovery, access controls, and expected performance could be tested |
+
+Example: a static learning site has unpredictable traffic and no server-side application logic. Compare object storage plus a CDN against an always-running web server. Evaluate private access to the origin, TLS, caching, deployment, and operating effort. Explain what would change if the site needed authenticated, user-specific data. Treat this as a design exercise rather than a deployment claim.
+
 ## Status and integrity
 
-This is a living study guide, not an official AWS publication. It contains original educational notes, not actual exam questions, exam recollections or answer dumps. Labs are proposed exercises until independently completed. Service features, prices and quotas change; check the linked AWS documentation before deploying. Certification completion is not asserted here.
+This is a living study guide, not an official AWS publication. It contains original educational notes, not actual exam questions, exam recollections or answer dumps. Labs are proposed exercises until independently completed. Service features, prices and quotas change; check the linked AWS documentation before deploying. The maintainer earned AWS Certified Solutions Architect – Associate in December 2026. This does not make the guide an official AWS publication or imply that every lab has been completed. Credentials are listed on the [maintainer's LinkedIn profile](https://www.linkedin.com/in/saisrivatsat/details/certifications/).
 
 
 ## Cloud Architect | Exam Studio
